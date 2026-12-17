@@ -25,3 +25,11 @@ dist-ssr
 
 # files
 implementation_plan.md
+
+# Next.js build output
+.next/
+out/
+
+# Environment files (keep the example)
+.env*
+!.env.example
